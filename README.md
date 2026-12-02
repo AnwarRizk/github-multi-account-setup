@@ -4,6 +4,8 @@ A practical guide to using **multiple GitHub accounts** on one machine (Linux/ma
 
 The examples use a **personal** and a **work** account because that is the most common case, but the same method works for **any number of accounts**: two work accounts, a client account, an open-source or side-project account, a university account, and so on. See [Adding more accounts](#8-adding-more-accounts) to extend the setup.
 
+> **Using Windows?** Go to the **[Windows guide (README-windows.md)](README-windows.md)** for PowerShell commands and Windows-specific fixes. If you use Git Bash, this guide works as written.
+
 ## How it works
 
 Two separate things decide "who you are" on GitHub:
